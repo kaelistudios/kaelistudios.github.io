@@ -6,7 +6,7 @@
 <!-- Verificación del dominio en Pinterest (perfil de Kaeli) -->
 <meta name="p:domain_verify" content="e3972ace3bbca417fce1c403c3f4c29e"/>
 <title>Kaeli · Apps sencillas para el día a día</title>
-<meta name="description" content="Kaeli crea apps sencillas para crear actividades imprimibles, organizar a la familia y recibir reservas sin comisión. / Simple apps for printable activities, family planning and commission-free bookings.">
+<meta name="description" content="Kaeli crea apps sencillas para crear actividades imprimibles, organizar a la familia, ordenar citas y cobros y recibir reservas sin comisión. / Simple apps for printable activities, family planning, appointments and payments, and commission-free bookings.">
 <meta name="theme-color" content="#0d2453">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="es_LA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Kaeli · Apps sencillas para el día a día">
-<meta property="og:description" content="Wibblo, Blunkoo y AlojaConmigo: apps para crear, organizarte y trabajar mejor.">
+<meta property="og:description" content="Wibblo, Blunkoo, Sesly y AlojaConmigo: apps para crear, organizarte y trabajar mejor.">
 <meta property="og:url" content="https://kaeliapps.com/">
 <meta property="og:image" content="https://kaeliapps.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 <meta property="og:image:alt" content="Logo de Kaeli">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kaeli · Apps sencillas para el día a día">
-<meta name="twitter:description" content="Wibblo, Blunkoo y AlojaConmigo: apps para crear, organizarte y trabajar mejor.">
+<meta name="twitter:description" content="Wibblo, Blunkoo, Sesly y AlojaConmigo: apps para crear, organizarte y trabajar mejor.">
 <meta name="twitter:image" content="https://kaeliapps.com/og-image.png">
 <script>
   // Idioma según el navegador: español o inglés (si no es ninguno, español).
@@ -58,8 +58,9 @@
   img { max-width:100%; height:auto; }
   a { color:inherit; }
   a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:12px; }
-  /* Apps ocultas hasta que estén en alguna tienda: quitar el atributo hidden para mostrarlas. Excepción: Sesly se
-     muestra antes, con «Próximamente» (decisión de la dueña del 12 nov de 2026, para el nombre de WhatsApp). */
+  /* Apps ocultas hasta que estén en alguna tienda: quitar el atributo hidden para mostrarlas. Las que ya están en
+     las tiendas llevan «Descargar» hacia https://<app>.kaeliapps.com/descargar/ (o /download/), que manda a la tienda
+     del teléfono, y «Conocer» hacia su sitio. */
   [hidden] { display:none !important; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
 
@@ -188,7 +189,7 @@
       <div class="wrap">
         <p class="eyebrow">Apps de Kaeli</p>
         <h1>Menos enredo, <em>más tiempo</em> para lo tuyo.</h1>
-        <p class="lead">Creamos apps sencillas para tu día a día: para crear actividades, organizar a la familia y recibir reservas en tu alojamiento. En español e inglés.</p>
+        <p class="lead">Creamos apps sencillas para tu día a día: para crear actividades, organizar a la familia, ordenar tus citas y cobros y recibir reservas en tu alojamiento. En español e inglés.</p>
 
         <p class="pick-title">¿Qué necesitas hoy?</p>
         <nav class="pick" aria-label="Elige una app">
@@ -216,8 +217,9 @@
             <li>Exporta a PDF e imprime para la casa, una fiesta o un evento.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://wibblo.kaeliapps.com/">Descargar Wibblo gratis</a>
-            <span class="status">Disponible en App Store · pronto en Google Play</span>
+            <a class="btn" href="https://wibblo.kaeliapps.com/descargar/">Descargar Wibblo gratis</a>
+            <a class="btn ghost" href="https://wibblo.kaeliapps.com/">Conocer Wibblo</a>
+            <span class="status">En App Store y Google Play</span>
           </div>
         </div>
         <img class="shot" src="capturas/wibblo-inicio-es.webp" width="560" height="848" loading="lazy" decoding="async" alt="Pantalla de Wibblo">
@@ -236,8 +238,9 @@
             <li>Recordatorios que llegan aunque no tengas conexión.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://blunkoo.kaeliapps.com/">Conocer Blunkoo</a>
-            <span class="status">Muy pronto · 30 días gratis</span>
+            <a class="btn" href="https://blunkoo.kaeliapps.com/descargar/">Descargar Blunkoo</a>
+            <a class="btn ghost" href="https://blunkoo.kaeliapps.com/">Conocer Blunkoo</a>
+            <span class="status">En App Store y Google Play · 30 días gratis</span>
           </div>
         </div>
         <img class="shot" src="capturas/blunkoo-es.webp" width="560" height="848" loading="lazy" decoding="async" alt="Pantalla de Blunkoo">
@@ -285,7 +288,7 @@
       <article class="app sesly" id="sesly">
         <div class="app-head">
           <img src="sesly-icon.png" width="96" height="96" alt="">
-          <div><span class="for">Para quienes trabajan por sesiones</span><h2>Sesly <span class="soon">Próximamente</span></h2><p class="by">Sesly, una app de Kaeli</p></div>
+          <div><span class="for">Para quienes trabajan por sesiones</span><h2>Sesly</h2><p class="by">Sesly, una app de Kaeli</p></div>
         </div>
         <div class="app-body">
           <h3>Tus citas, clientes y cobros, en orden y en un solo lugar.</h3>
@@ -295,8 +298,9 @@
             <li>Saldos y estados de cuenta sin enredos.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://sesly.kaeliapps.com/?lang=es">Conocer Sesly</a>
-            <span class="status">Próximamente en App Store y Google Play · 30 días gratis</span>
+            <a class="btn" href="https://sesly.kaeliapps.com/descargar/">Descargar Sesly</a>
+            <a class="btn ghost" href="https://sesly.kaeliapps.com/?lang=es">Conocer Sesly</a>
+            <span class="status">En App Store y Google Play · 30 días gratis</span>
           </div>
         </div>
         <img class="shot" src="capturas/sesly-es.webp" width="560" height="848" loading="lazy" decoding="async" alt="Pantalla de Sesly">
@@ -378,7 +382,7 @@
       <div class="wrap">
         <p class="eyebrow">Apps by Kaeli</p>
         <h1>Less hassle, <em>more time</em> for what matters.</h1>
-        <p class="lead">We make simple apps for everyday life: to create activities, keep the family organized and get bookings for your rental. In English and Spanish.</p>
+        <p class="lead">We make simple apps for everyday life: to create activities, keep the family organized, manage your appointments and payments, and get bookings for your rental. In English and Spanish.</p>
 
         <p class="pick-title">What do you need today?</p>
         <nav class="pick" aria-label="Choose an app">
@@ -406,8 +410,9 @@
             <li>Export to PDF and print for home, a party or an event.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://wibblo.kaeliapps.com/">Get Wibblo for free</a>
-            <span class="status">On the App Store · Google Play coming soon</span>
+            <a class="btn" href="https://wibblo.kaeliapps.com/download/">Get Wibblo for free</a>
+            <a class="btn ghost" href="https://wibblo.kaeliapps.com/en/">Discover Wibblo</a>
+            <span class="status">On the App Store and Google Play</span>
           </div>
         </div>
         <img class="shot" src="capturas/wibblo-inicio-en.webp" width="560" height="848" loading="lazy" decoding="async" alt="Wibblo screen">
@@ -426,8 +431,9 @@
             <li>Reminders that arrive even when you're offline.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://blunkoo.kaeliapps.com/">Discover Blunkoo</a>
-            <span class="status">Coming soon · 30 days free</span>
+            <a class="btn" href="https://blunkoo.kaeliapps.com/descargar/">Get Blunkoo</a>
+            <a class="btn ghost" href="https://blunkoo.kaeliapps.com/">Discover Blunkoo</a>
+            <span class="status">On the App Store and Google Play · 30 days free</span>
           </div>
         </div>
         <img class="shot" src="capturas/blunkoo-en.webp" width="560" height="848" loading="lazy" decoding="async" alt="Blunkoo screen">
@@ -475,7 +481,7 @@
       <article class="app sesly" id="sesly-en">
         <div class="app-head">
           <img src="sesly-icon.png" width="96" height="96" alt="">
-          <div><span class="for">For professionals who work in sessions</span><h2>Sesly <span class="soon">Coming soon</span></h2><p class="by">Sesly by Kaeli</p></div>
+          <div><span class="for">For professionals who work in sessions</span><h2>Sesly</h2><p class="by">Sesly by Kaeli</p></div>
         </div>
         <div class="app-body">
           <h3>Your appointments, clients and payments, organized in one place.</h3>
@@ -485,8 +491,9 @@
             <li>Balances and account statements without the hassle.</li>
           </ul>
           <div class="actions">
-            <a class="btn" href="https://sesly.kaeliapps.com/?lang=en">Discover Sesly</a>
-            <span class="status">Coming soon to the App Store and Google Play · 30 days free</span>
+            <a class="btn" href="https://sesly.kaeliapps.com/download/">Get Sesly</a>
+            <a class="btn ghost" href="https://sesly.kaeliapps.com/?lang=en">Discover Sesly</a>
+            <span class="status">On the App Store and Google Play · 30 days free</span>
           </div>
         </div>
         <img class="shot" src="capturas/sesly-en.webp" width="560" height="848" loading="lazy" decoding="async" alt="Sesly screen">
